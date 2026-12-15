@@ -7,159 +7,282 @@
   <meta name="description" content="A Crase é uma agência de tráfego pago para clínicas e médicos. A gente entende o negócio, a operação e o atendimento antes de falar de campanha.">
   <meta property="og:title" content="Lead não é paciente.">
   <meta property="og:description" content="Tráfego pago para clínicas e médicos, do anúncio à agenda.">
-  <meta property="og:image" content="img/retrato.jpg">
+  <meta property="og:image" content="https://crase.cloud/img/retrato.jpg">
+  <meta name="theme-color" content="#4A0F26">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 
-<header>
-  <div class="caixa">
-    <a class="marca" href="#">Crase</a>
-    <nav>
+<div class="barra"><div class="wrap">
+  <span><i class="star"></i>Tráfego pago para clínicas e médicos</span>
+  <a class="sec" href="https://www.instagram.com/crase.ag/" target="_blank" rel="noopener">@crase.ag</a>
+</div></div>
+
+<header id="topo">
+  <div class="wrap nav">
+    <a href="#" class="marca" aria-label="Crase, início">Crase</a>
+    <nav class="menu" id="menu">
       <a href="#servicos">Serviços</a>
-      <a href="#processo">Como funciona</a>
+      <a href="#paciente">O paciente</a>
       <a href="#conteudo">Conteúdo</a>
+      <a href="#processo">Como funciona</a>
     </nav>
-    <!-- Contato: hoje abre o direct do Instagram. Para usar WhatsApp, trocar por https://wa.me/55DDDNUMERO -->
-    <a class="marca" style="font: 700 14px Aileron" href="https://ig.me/m/crase.ag">Falar com a Crase</a>
+    <a href="#contato" class="btn btn-vinho">Falar com a Crase</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main>
+<section class="hero">
+  <div class="ceu" id="ceu" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="selo rv"><i class="star"></i>Para donos de clínica e médicos</span>
+      <h1 class="rv d1">Lead não é <span class="sel"><i></i>paciente</span>.</h1>
+      <p class="lead rv d2">Campanha que enche o WhatsApp e não enche a agenda está <strong>medindo a coisa errada.</strong></p>
+      <div class="ctas rv d3">
+        <a href="#contato" class="btn btn-vinho">Falar com a Crase</a>
+        <a href="#servicos" class="btn btn-claro">Ver serviços</a>
+      </div>
+      <div class="provas rv d3">
+        <span class="selo">Google e Meta</span>
+        <span class="selo">Do anúncio à agenda</span>
+        <span class="selo">Relatório e reunião</span>
+      </div>
+    </div>
+    <div class="palco rv d2">
+      <div class="tela"><img src="img/retrato.jpg" alt="Retrato da equipe da Crase"></div>
+      <figure class="solta a"><img src="img/post-lead.jpg" alt="Post: lead não é paciente"><span>do feed</span></figure>
+      <figure class="solta b"><img src="img/post-contato.jpg" alt="Post: contato não é paciente"><span>@crase.ag</span></figure>
+      <div class="balao a">“Entraram 40 contatos.” Quantos chegaram ao consultório?</div>
+      <div class="balao b">O anúncio traz mensagem. A consulta é outra conta.</div>
+    </div>
+  </div>
+</section>
 
-  <section class="bordo capa">
-    <span class="estrela" style="--t:44px; top:110px; right:6%"></span>
-    <div class="caixa duas">
+<div class="faixa" aria-hidden="true"><div class="trilho">
+  <span>Blueprint</span><span>Gestão de anúncios</span><span>Criativos</span><span>Site e landing page</span><span>Backstage</span>
+  <span>Blueprint</span><span>Gestão de anúncios</span><span>Criativos</span><span>Site e landing page</span><span>Backstage</span>
+</div></div>
+
+<section class="pad">
+  <div class="wrap">
+    <div class="cab">
+      <span class="selo rv">Do clique à consulta</span>
+      <h2 class="rv d1">O relatório de tráfego <span class="sel"><i></i>para cedo</span> demais.</h2>
+      <p class="rv d2">A gente cruza o que aparece no gerenciador de anúncios com o que acontece <strong>no WhatsApp e na agenda.</strong></p>
+    </div>
+    <div class="quatro">
+      <article class="tq rv"><div class="num">1</div><h3>Contatos</h3><p>Quem chamou. É onde muito relatório termina.</p></article>
+      <article class="tq rv d1"><div class="num">2</div><h3>Qualificados</h3><p>Quem procura um atendimento que a clínica oferece.</p></article>
+      <article class="tq rv d2"><div class="num">3</div><h3>Agendados</h3><p>Quem saiu da conversa com horário marcado.</p></article>
+      <article class="tq rv d3"><div class="num">4</div><h3>Compareceram</h3><p>Quem chegou ao consultório.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="bloco lavanda pad" id="servicos">
+  <div class="wrap">
+    <div class="cab">
+      <span class="selo rv">Serviços</span>
+      <h2 class="rv d1">A agenda depende de mais do que o <span class="sel"><i></i>anúncio</span>.</h2>
+    </div>
+    <div class="tres">
+      <article class="sv rv">
+        <div class="topo"><b>anúncios</b><i class="star"></i></div>
+        <div class="corpo"><h3>Gestão de anúncios</h3><ul><li>Uma ou duas plataformas: Google e Meta</li><li>Estrutura das campanhas</li><li>Otimização</li><li>Reunião e relatório</li></ul><a class="ir" href="#contato" data-serv="Gestão de anúncios">Quero conversar <i class="star"></i></a></div>
+      </article>
+      <article class="sv rv d1">
+        <div class="topo"><b>criativos</b><i class="star"></i></div>
+        <div class="corpo"><h3>Criativos e site</h3><ul><li>Criativos estáticos</li><li>Roteiros de vídeo</li><li>Edição de vídeo</li><li>Site e landing page</li></ul><a class="ir" href="#contato" data-serv="Criativos e site">Quero conversar <i class="star"></i></a></div>
+      </article>
+      <article class="sv rv d2">
+        <div class="topo"><b>backstage</b><i class="star"></i></div>
+        <div class="corpo"><h3>Backstage</h3><ul><li>Mapeamento dos processos da clínica</li><li>Gaps e plano de melhoria</li><li>Recomendação de ferramenta</li><li>Acompanhamento do que foi estruturado</li></ul><a class="ir" href="#contato" data-serv="Backstage">Quero conversar <i class="star"></i></a></div>
+      </article>
+    </div>
+    <div class="faixa-blueprint rv">
       <div>
-        <div class="rotulo">[ Para donos de clínica e médicos ]</div>
-        <h1>Lead não é <span class="sel"><i></i>paciente</span>.</h1>
-        <p>Campanha que enche o WhatsApp e não enche a agenda está <strong>medindo a coisa errada.</strong></p>
-        <a class="botao" href="https://ig.me/m/crase.ag">Falar com a Crase</a>
+        <h3>Blueprint: saber onde a clínica está</h3>
+        <p>A análise inicial do seu mercado e da sua operação, sem contrato mensal.</p>
+        <div class="itens"><span>Documento completo</span><span>Reunião para explicar tudo</span><span>1 semana de suporte</span></div>
       </div>
-      <img src="img/retrato.jpg" alt="Retrato da equipe da Crase">
+      <a href="#contato" class="btn btn-claro" data-serv="Blueprint">Pedir o Blueprint</a>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="papel">
-    <div class="caixa duas">
-      <div>
-        <div class="rotulo">[ Do clique à consulta ]</div>
-        <h2>O relatório de tráfego <span class="sel"><i></i>para cedo</span> demais.</h2>
-        <p class="intro">“Entraram 40 contatos.” Quantos chegaram ao consultório? A gente cruza o que aparece no gerenciador de anúncios com o que acontece <strong>no WhatsApp e na agenda.</strong></p>
+<section class="noite escuro pad" id="paciente">
+  <div class="wrap">
+    <div class="cab">
+      <span class="selo rv">A decisão do paciente</span>
+      <h2 class="rv d1">O paciente ainda está <span class="sel"><i></i>decidindo</span>.</h2>
+      <p class="rv d2">Quem vai fazer uma consulta de ticket alto <strong>raramente clica e agenda no mesmo dia.</strong> Isso leva dias, às vezes semanas.</p>
+    </div>
+  </div>
+  <div class="trajeto">
+    <div class="etapa rv"><em>01</em><p>Pesquisa no Google</p></div>
+    <div class="etapa rv d1"><em>02</em><p>Entra no seu Instagram</p></div>
+    <div class="etapa rv d2"><em>03</em><p>Salva e manda para alguém</p></div>
+    <div class="etapa rv d3"><em>04</em><p>Só depois chama</p></div>
+  </div>
+</section>
+
+<section class="pad" id="conteudo">
+  <div class="wrap">
+    <div class="cab">
+      <span class="selo rv">Direto do nosso Instagram</span>
+      <h2 class="rv d1">Boa decisão começa com <span class="sel"><i></i>boa pergunta</span>.</h2>
+    </div>
+    <div class="mural">
+      <a class="pol rv" href="https://www.instagram.com/p/Dg8jnXXlpRF/" target="_blank" rel="noopener"><img src="img/post-lead.jpg" alt="" loading="lazy"><span>Lead não é paciente</span></a>
+      <a class="pol rv d1" href="https://www.instagram.com/p/Dgakb7ClYbl/" target="_blank" rel="noopener"><img src="img/post-primeiro-contato.jpg" alt="" loading="lazy"><span>Quem nunca ouviu falar de você</span></a>
+      <a class="pol rv d2" href="https://www.instagram.com/p/DgNsmIIlaSl/" target="_blank" rel="noopener"><img src="img/post-nao-agenda.jpg" alt="" loading="lazy"><span>Chama e não agenda</span></a>
+      <a class="pol rv d3" href="https://www.instagram.com/p/DgLQ4c1lXXe/" target="_blank" rel="noopener"><img src="img/post-contato.jpg" alt="" loading="lazy"><span>Contato não é paciente</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="pad" style="padding-top:20px">
+  <div class="wrap duas">
+    <div class="midias rv">
+      <div class="v"><video src="video/blueprint.mp4" poster="img/poster-blueprint.jpg" controls playsinline preload="none" aria-label="Vídeo: o que é o Blueprint"></video></div>
+      <div class="f f1"><img src="img/conversa.jpg" alt="Conversa em uma mesa de café" loading="lazy"></div>
+      <div class="f f2"><img src="img/telefone.jpg" alt="Telefone antigo fora do gancho" loading="lazy"></div>
+    </div>
+    <div>
+      <span class="selo rv">Como a gente trabalha</span>
+      <h2 class="rv d1" style="margin-top:22px">Antes da campanha, vem a <span class="sel"><i></i>conversa</span>.</h2>
+      <p class="txt rv d2">A gente trabalha lado a lado com a clínica. Dá o play e entende por onde começar.</p>
+      <ul class="lista rv d2">
+        <li><i><span class="star"></span></i>Entende o negócio antes de anunciar</li>
+        <li><i><span class="star"></span></i>Olha a operação e o atendimento</li>
+        <li><i><span class="star"></span></i>Acompanha do clique até a consulta</li>
+        <li><i><span class="star"></span></i>Explica o que os números mostram</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="bloco marinho escuro pad" id="processo">
+  <div class="wrap">
+    <div class="cab">
+      <span class="selo rv">Como funciona</span>
+      <h2 class="rv d1">Tráfego é <span class="sel"><i></i>processo</span>.</h2>
+      <p class="rv d2">Quem espera retorno em 30 dias costuma desligar <strong>antes de a curva virar.</strong> Cada fase tem uma tarefa.</p>
+    </div>
+    <div class="fases">
+      <div class="fase rv"><small>Primeiro</small><h3>Fundação</h3><p>Medir certo antes de otimizar.</p></div>
+      <div class="fase rv d1"><small>Depois</small><h3>Testes</h3><p>Uma pergunta de cada vez.</p></div>
+      <div class="fase rv d2"><small>Por último</small><h3>Escala</h3><p>Só com a agenda pronta para receber.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="selo rv">Fala com a gente</span>
+      <h2 class="rv d1">A conversa começa com o seu <span class="sel"><i></i>cenário</span>.</h2>
+      <ul class="passos rv d2">
+        <li><b>1</b>Conta como é a sua clínica hoje</li>
+        <li><b>2</b>Marca o que está precisando</li>
+        <li><b>3</b>Envia, e a gente olha junto</li>
+      </ul>
+    </div>
+    <!-- Com WhatsApp: preencher data-wa com 55 + DDD + número, só dígitos. Vazio = copia o texto e abre o direct. -->
+    <form id="form" data-wa="" class="rv d1">
+      <div class="campo duo">
+        <label><span class="lb">Seu nome</span><input name="nome" placeholder="Ex.: Dra. Ana"></label>
+        <label><span class="lb">Cidade</span><input name="cidade" placeholder="Ex.: Itajaí"></label>
       </div>
-      <div class="funil">
-        <div>Contatos</div>
-        <div>Qualificados</div>
-        <div>Agendados</div>
-        <div>Compareceram</div>
-      </div>
-    </div>
-  </section>
+      <div class="campo"><span class="lb">Você é</span><div class="chips" data-g="tipo"><button type="button">Dono de clínica</button><button type="button">Médico</button><button type="button">Outro profissional da saúde</button></div></div>
+      <div class="campo"><span class="lb">O que você procura</span><div class="chips" data-g="servico" data-multi><button type="button">Blueprint</button><button type="button">Gestão de anúncios</button><button type="button">Criativos e site</button><button type="button">Backstage</button></div></div>
+      <div class="campo"><span class="lb">Hoje você anuncia?</span><div class="chips" data-g="anuncia"><button type="button">Sim</button><button type="button">Já anunciei e parei</button><button type="button">Ainda não</button></div></div>
+      <button class="btn btn-vinho" type="submit">Enviar mensagem</button>
+      <p class="aviso" id="aviso" role="status"></p>
+      <p class="obs">A mensagem vai pelo Instagram da Crase. Não inclua dados de pacientes.</p>
+    </form>
+  </div>
+</section>
 
-  <section class="tinta">
-    <div class="caixa duas">
-      <div>
-        <div class="rotulo">[ A decisão do paciente ]</div>
-        <h2>O paciente ainda está <span class="sel"><i></i>decidindo</span>.</h2>
-        <p class="intro">Quem vai fazer uma consulta de ticket alto <strong>raramente clica e agenda no mesmo dia.</strong> Por isso a campanha fala com quem ainda não conhece a clínica e com quem já conhece, cada um do seu jeito.</p>
-      </div>
-      <ol class="passos">
-        <li>Pesquisa no Google</li>
-        <li>Entra no seu Instagram</li>
-        <li>Salva e manda para alguém</li>
-        <li>Só depois chama</li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="lavanda" id="servicos">
-    <span class="estrela" style="--t:40px; top:90px; right:8%"></span>
-    <div class="caixa">
-      <div class="rotulo">[ Serviços ]</div>
-      <h2>A agenda depende de mais<br> do que o <span class="sel"><i></i>anúncio</span>.</h2>
-      <div class="cartoes">
-        <article class="cartao">
-          <h3>Blueprint</h3>
-          <p>A análise inicial do seu mercado e da sua operação</p>
-          <ul><li>Documento completo</li><li>Reunião para explicar tudo</li><li>1 semana de suporte</li><li>Sem contrato mensal</li></ul>
-        </article>
-        <article class="cartao">
-          <h3>Gestão de anúncios</h3>
-          <p>Uma ou duas plataformas: Google e Meta</p>
-          <ul><li>Estrutura das campanhas</li><li>Otimização</li><li>Reunião</li><li>Relatório</li></ul>
-        </article>
-        <article class="cartao">
-          <h3>Criativos e site</h3>
-          <p>O que o paciente vê antes de chamar</p>
-          <ul><li>Criativos estáticos</li><li>Roteiros de vídeo</li><li>Edição de vídeo</li><li>Site e landing page</li></ul>
-        </article>
-        <article class="cartao">
-          <h3>Backstage</h3>
-          <p>A rotina interna da clínica, organizada</p>
-          <ul><li>Mapeamento dos processos da clínica</li><li>Gaps encontrados e plano de melhoria</li><li>Recomendação de ferramenta para a rotina</li><li>Acompanhamento do que foi estruturado</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="papel" id="processo">
-    <div class="caixa">
-      <div class="rotulo">[ Como funciona ]</div>
-      <h2>Tráfego é <span class="sel"><i></i>processo</span>.</h2>
-      <p class="intro">Quem espera retorno em 30 dias costuma desligar <strong>antes de a curva virar.</strong> Cada fase tem uma tarefa.</p>
-      <div class="fases">
-        <div><h3>Fundação</h3><p>Medir certo antes de otimizar.</p></div>
-        <div><h3>Testes</h3><p>Uma pergunta de cada vez.</p></div>
-        <div><h3>Escala</h3><p>Só com a agenda pronta para receber.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="rose">
-    <div class="caixa duas">
-      <img class="foto" src="img/conversa.jpg" alt="Conversa em uma mesa de café">
-      <div>
-        <div class="rotulo">[ Como a gente trabalha ]</div>
-        <h2>Antes da campanha, vem a <span class="sel"><i></i>conversa</span>.</h2>
-        <p class="intro">A gente trabalha lado a lado com a clínica: entende <strong>o negócio, a operação e o atendimento</strong> antes de falar de anúncio.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="marinho" id="conteudo">
-    <div class="caixa">
-      <div class="rotulo">[ Do nosso Instagram ]</div>
-      <h2>Boa decisão começa<br> com <span class="sel"><i></i>boa pergunta</span>.</h2>
-      <div class="posts">
-        <a href="https://www.instagram.com/p/Dg8jnXXlpRF/"><img src="img/post-lead.jpg" alt="Post: Lead não é paciente"></a>
-        <a href="https://www.instagram.com/p/Dgakb7ClYbl/"><img src="img/post-primeiro-contato.jpg" alt="Post: anunciar para quem nunca ouviu falar de você"></a>
-        <a href="https://www.instagram.com/p/DgNsmIIlaSl/"><img src="img/post-nao-agenda.jpg" alt="Post: por que o lead chama e não agenda"></a>
-        <a href="https://www.instagram.com/p/DgLQ4c1lXXe/"><img src="img/post-contato.jpg" alt="Post: contato não é paciente"></a>
-      </div>
-      <a href="https://www.instagram.com/crase.ag/"><strong>Seguir @crase.ag</strong></a>
-    </div>
-  </section>
-
-  <section class="bordo final">
-    <span class="estrela" style="--t:48px; top:70px; left:9%"></span>
-    <span class="estrela" style="--t:24px; top:135px; left:14%"></span>
-    <div class="caixa">
-      <h2>Sabe onde sua clínica<br> perde <span class="sel"><i></i>paciente</span>?</h2>
-      <p>Chama a gente no direct e conta como está a captação hoje. A gente olha junto.</p>
-      <a class="botao" href="https://ig.me/m/crase.ag">Falar com a Crase</a>
-    </div>
-  </section>
-
+<section class="final escuro">
+  <div class="wrap">
+    <h2 class="rv">Sabe onde sua clínica perde <span class="sel"><i></i>paciente</span>?</h2>
+    <p class="rv d1">Chama a gente no direct e conta como está a captação hoje.</p>
+    <a class="btn rv d2" href="https://ig.me/m/crase.ag" target="_blank" rel="noopener">Falar com a Crase</a>
+  </div>
+</section>
 </main>
 
 <footer>
-  <div class="caixa">
-    <span class="marca">Crase</span>
-    <span>Tráfego pago para clínicas e médicos</span>
-    <a href="https://www.instagram.com/crase.ag/">@crase.ag</a>
+  <div class="wrap">
+    <a href="#" class="marca">Crase</a>
+    <p>Tráfego pago para clínicas e médicos.</p>
+    <div class="redes">
+      <a href="https://www.instagram.com/crase.ag/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://ig.me/m/crase.ag" target="_blank" rel="noopener">Direct</a>
+    </div>
+    <p>© 2026 Crase</p>
+    <div class="dev-franzano"><a href="https://franzano.com.br/?utm_source=site-crase&amp;utm_medium=rodape&amp;utm_campaign=desenvolvido-por" target="_blank" rel="noopener">Desenvolvido por <img src="img/franzano.png" alt="Franzano" width="58" height="20"></a></div>
   </div>
 </footer>
 
+<a class="flutua" href="https://ig.me/m/crase.ag" target="_blank" rel="noopener" aria-label="Falar no direct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 3 10.5 14.5M22 3l-7 18-4.5-6.5L3 10z"/></svg></a>
+
+<script>
+(() => {
+  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const h = document.getElementById('topo'), b = document.getElementById('burger');
+  const rolar = () => h.classList.toggle('rolou', scrollY > 10);
+  rolar(); addEventListener('scroll', rolar, { passive: true });
+  b.onclick = () => b.setAttribute('aria-expanded', h.classList.toggle('aberto'));
+  document.querySelectorAll('#menu a').forEach(a => a.onclick = () => h.classList.remove('aberto'));
+
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -30px 0px' });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // estrelas subindo na capa
+  if (!reduz) for (let i = 0; i < 12; i++) {
+    const s = document.createElement('i'); s.className = 'star';
+    s.style.cssText = `--t:${10 + Math.random() * 26}px;left:${Math.random() * 100}%;animation-duration:${10 + Math.random() * 10}s;animation-delay:${-Math.random() * 18}s`;
+    document.getElementById('ceu').appendChild(s);
+  }
+
+  document.querySelectorAll('.chips').forEach(g => g.querySelectorAll('button').forEach(bt => {
+    bt.setAttribute('aria-pressed', 'false');
+    bt.onclick = () => {
+      if (!g.hasAttribute('data-multi')) g.querySelectorAll('button').forEach(x => x !== bt && x.setAttribute('aria-pressed', 'false'));
+      bt.setAttribute('aria-pressed', bt.getAttribute('aria-pressed') !== 'true');
+    };
+  }));
+  document.querySelectorAll('[data-serv]').forEach(a => a.addEventListener('click', () =>
+    document.querySelectorAll('[data-g="servico"] button').forEach(x => { if (x.textContent === a.dataset.serv) x.setAttribute('aria-pressed', 'true'); })));
+
+  const f = document.getElementById('form'), aviso = document.getElementById('aviso');
+  const marcados = g => [...f.querySelectorAll(`[data-g="${g}"] [aria-pressed="true"]`)].map(x => x.textContent);
+  const avisar = t => { aviso.textContent = t; aviso.classList.add('on'); };
+  f.onsubmit = async e => {
+    e.preventDefault();
+    const serv = marcados('servico');
+    if (!serv.length) return avisar('Marque pelo menos uma opção em "O que você procura".');
+    const nome = f.nome.value.trim(), cidade = f.cidade.value.trim();
+    const linhas = ['Oi, Crase! Vim pelo site.', ''];
+    if (nome) linhas.push('Nome: ' + nome);
+    if (cidade) linhas.push('Cidade: ' + cidade);
+    if (marcados('tipo').length) linhas.push('Sou: ' + marcados('tipo')[0]);
+    linhas.push('Procuro: ' + serv.join(', '));
+    if (marcados('anuncia').length) linhas.push('Anuncio hoje: ' + marcados('anuncia')[0]);
+    const texto = linhas.join('\n');
+    if (f.dataset.wa) return window.open(`https://wa.me/${f.dataset.wa}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
+    let copiou = true;
+    try { await navigator.clipboard.writeText(texto); } catch { copiou = false; }
+    window.open('https://ig.me/m/crase.ag', '_blank', 'noopener');
+    avisar(copiou ? 'Mensagem copiada. É só colar no direct e enviar.' : 'Abrimos o direct. Conta para a gente o que você procura.');
+  };
+})();
+</script>
 </body>
 </html>
