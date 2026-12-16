@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CRM Crase · WhatsApp integrado com origem de cada contato</title>
+<meta name="description" content="CRM com WhatsApp integrado, rastreabilidade da consulta até o anúncio e relatórios com link para cada conversa. Planos a partir de R$ 97/mês.">
+<meta property="og:title" content="CRM Crase · WhatsApp integrado com origem de cada contato">
+<meta property="og:description" content="CRM com WhatsApp integrado, rastreabilidade da consulta até o anúncio e relatórios com link para cada conversa. Planos a partir de R$ 97/mês.">
+<meta name="theme-color" content="#4a0f26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/freeserif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/aileron-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<style>.base{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 36px;padding:0;list-style:none}
+.base li{border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;font-size:16px;background:var(--card)}
+.base li b{color:var(--acc)}
+.tog{display:inline-flex;border:1.5px solid var(--line);border-radius:999px;padding:4px;margin-bottom:28px;background:var(--card)}
+.tog button{border:0;background:none;color:var(--ink);font:700 15px/1 var(--sans);padding:12px 18px;border-radius:999px;cursor:pointer;min-height:44px}
+.tog button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.plano{border:1.5px solid var(--line);border-radius:32px;padding:clamp(26px,3vw,36px);background:var(--card);display:flex;flex-direction:column;position:relative}
+.plano h3{font-size:36px}
+.plano .d{font-size:17px;color:var(--soft);margin:8px 0 20px;min-height:3em}
+.plano .v{font:300 54px/1 var(--sans);letter-spacing:-.03em;margin:0}
+.plano .v small{font-size:18px;margin-right:4px}
+.plano .v span{font-size:17px;color:var(--soft);letter-spacing:0}
+.plano .n{font-size:15px;color:var(--soft);margin:8px 0 22px;min-height:1.4em}
+.plano ul{list-style:none;padding:0;margin:0 0 28px;flex:1}
+.plano li{padding:11px 0 11px 26px;border-top:1px solid var(--line);font-size:17px;position:relative}
+.plano li::before{content:"";position:absolute;left:2px;top:16px;width:11px;height:6px;border-left:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(-45deg)}
+.plano .btn{justify-content:center}
+.plano .btn.g{background:var(--vinho);color:#fff}
+.plano.top{background:var(--bordo);color:var(--papel);border-color:var(--bordo)}
+.plano.top .d,.plano.top .n,.plano.top .v span{color:rgba(243,239,233,.92)}
+.plano.top li{border-color:rgba(243,239,233,.2)}
+.plano.top li::before{border-color:var(--rose)}
+.plano.top .btn{background:var(--rose);color:var(--bordo)}
+.selo{position:absolute;top:-14px;left:28px;background:var(--rose);color:var(--bordo);font:700 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:8px 14px;border-radius:999px}
+.letras{font-size:16px;color:var(--soft);margin:28px 0 0;max-width:none}
+@media(max-width:960px){.planos{grid-template-columns:1fr}.plano .d{min-height:0}}
+.tab{width:100%;border-collapse:collapse;margin-top:40px;font-size:16px}
+.tab th,.tab td{padding:14px 12px;border-bottom:1px solid var(--line);text-align:center}
+.tab th:first-child,.tab td:first-child{text-align:left}
+.tab thead th{font:400 24px/1 var(--serif)}
+.tab td.s{color:var(--vinho);font-weight:700}
+.tabw{overflow-x:auto}
+.fluxo{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:44px;counter-reset:f}
+.fluxo div{background:rgba(243,239,233,.08);border:1.5px solid rgba(243,239,233,.2);border-radius:22px;padding:20px;position:relative}
+.fluxo div::before{counter-increment:f;content:counter(f);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--rose);color:var(--bordo);font-weight:700;margin-bottom:14px}
+.fluxo b{display:block;font:400 22px/1.1 var(--serif);margin-bottom:6px}
+.fluxo span{font-size:15px;color:rgba(243,239,233,.88)}
+@media(max-width:960px){.fluxo{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.fluxo{grid-template-columns:1fr}}</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="topo dark">
+  <div class="w">
+    <a class="logo" href="index.html" aria-label="Crase, página inicial">Crase</a>
+    <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="index.html#metodo">Método</a>
+      <div class="dd"><button type="button" aria-expanded="false">Serviços</button><div class="painel"><a href="anuncios.html"><i class="ic ic-anuncios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l6 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a3.5 3.5 0 0 1 0 6"/><path d="M18.5 6a7.5 7.5 0 0 1 0 12"/></svg></i><span><b>Gestão de anúncios</b>Google Ads e Meta Ads</span></a><a href="criativos.html"><i class="ic ic-criativos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></i><span><b>Criativos e site</b>Anúncios, vídeos e páginas</span></a><a href="backstage.html"><i class="ic ic-backstage"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6.5 4.8 8.2 7.5 5"/><polyline points="3 12.5 4.8 14.2 7.5 11"/><polyline points="3 18.5 4.8 20.2 7.5 17"/><line x1="11" y1="7" x2="21" y2="7"/><line x1="11" y1="13" x2="21" y2="13"/><line x1="11" y1="19" x2="17" y2="19"/></svg></i><span><b>Backstage</b>Processos e projetos da clínica</span></a><a href="blueprint.html"><i class="ic ic-blueprint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg></i><span><b>Blueprint</b>Análise inicial, R$ 500</span></a><a href="crm.html" aria-current=page><i class="ic ic-crm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19.5 8H20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3.5"/></svg></i><span><b>CRM Crase</b>WhatsApp, origem e status</span></a></div></div>
+      <a href="crm.html" aria-current="page">CRM</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="index.html#faq">Dúvidas</a>
+      <a class="btn p wa" data-local="menu-celular" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag">Conversar no WhatsApp</a>
+    </nav>
+    <a class="btn p wa" data-local="menu" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag">Fale com a Crase</a>
+  </div>
+</header>
+<main>
+<section class="ph t-crm dark">
+  <i class="star bigstar" aria-hidden="true"></i>
+  <div class="w">
+    <div>
+      <p class="migalha"><a href="index.html">Início</a> / <a href="index.html#servicos">Serviços</a></p>
+      <svg class="ico ico-g" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19.5 8H20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3.5"/></svg>
+      <p class="rot">[ CRM Crase ]</p>
+      <h1>Lead que não é registrado vira <span class="sel">lead esquecido</span>.</h1>
+      <p class="lead">O CRM Crase reúne em uma única caixa de entrada os contatos que chegam pelos anúncios, pelo site e pelo WhatsApp, com a origem e o status de cada atendimento. Feito pela Crase para clínicas, disponível para empresas de qualquer segmento.</p>
+      <div class="acts"><a class="btn p" href="#planos">Ver os planos</a><a class="btn g wa" data-local="crm-topo" data-msg="Olá! Tenho interesse no CRM Crase." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
+    </div>
+    <div class="ficha rv"><p class="rot">Incluído em todos os planos</p><ul><li>WhatsApp integrado</li><li>Rastreabilidade da consulta até o anúncio</li><li>Relatórios com link para cada conversa</li><li>Status de cada atendimento</li></ul></div>
+  </div>
+</section>
+<section class="band">
+  <div class="w dois">
+    <div><p class="rot">[ O que resolve ]</p><h2>Quantos contatos ficaram <span class="sel">sem resposta</span> este mês?</h2></div>
+    <div>
+      <p class="lead">Sem um registro, ninguém sabe. E o que não se mede não se corrige.</p>
+      <p>Quando as conversas ficam espalhadas em celulares diferentes, a clínica perde contatos sem perceber, não sabe qual anúncio trouxe cada paciente e paga por campanhas que parecem boas no relatório e não enchem a agenda.</p>
+    </div>
+  </div>
+  <div class="w"><div class="cards">
+    <div class="cd rv"><i class="n">1</i><h3>Nenhum contato perdido</h3><p>Todas as conversas em uma caixa de entrada, com quem está atendendo e o que falta fazer.</p></div>
+    <div class="cd rv"><i class="n" style="background:var(--marinho)">2</i><h3>Origem de cada paciente</h3><p>A consulta agendada mostra de qual campanha e de qual anúncio a pessoa veio.</p></div>
+    <div class="cd rv"><i class="n" style="background:var(--azul)">3</i><h3>Relatório que se confere</h3><p>Cada número do relatório tem link para a conversa. Nada de planilha montada à mão.</p></div>
+  </div></div>
+</section>
+<section class="band dark" style="background:var(--vinho)">
+  <div class="w">
+    <p class="rot">[ Como funciona ]</p>
+    <h2>Do anúncio <span class="sel">à consulta</span>, registrado.</h2>
+    <div class="fluxo">
+      <div class="rv"><b>Anúncio</b><span>A pessoa clica no Google, no Meta ou no site.</span></div>
+      <div class="rv"><b>Conversa</b><span>O WhatsApp chega no CRM já com a origem.</span></div>
+      <div class="rv"><b>Atendimento</b><span>A equipe responde e atualiza o status.</span></div>
+      <div class="rv"><b>Follow-up</b><span>Quem não respondeu recebe retorno, nos planos com automação.</span></div>
+      <div class="rv"><b>Relatório</b><span>Agendamentos por campanha e por anúncio, com link para cada conversa.</span></div>
+    </div>
+  </div>
+</section>
+<section class="band" id="planos">
+  <div class="w">
+    <p class="rot">[ Planos ]</p>
+    <h2 style="margin-bottom:28px">Escolha o tamanho da <span class="sel">sua operação</span>.</h2>
+    <div class="tog" role="group" aria-label="Forma de pagamento">
+      <button type="button" id="t-mes" aria-pressed="true">Mensal</button>
+      <button type="button" id="t-vista" aria-pressed="false">6 meses à vista · 10% off</button>
+    </div>
+    <div class="planos">
+      <article class="plano rv">
+        <h3>Essencial</h3>
+        <p class="d">Para enxergar cada conversa e saber de qual anúncio veio cada consulta.</p>
+        <p class="v" data-m="97" data-a="523,80"><small>R$</small><em style="font-style:normal" class="pv">97</em> <span class="pu">/mês</span></p>
+        <p class="n pn">Contrato mínimo de 6 meses</p>
+        <ul><li>1 número de WhatsApp</li><li>Até 2 usuários</li><li>Rastreabilidade e relatórios</li><li>Suporte em horário comercial</li></ul>
+        <a class="btn g wa" data-local="crm-essencial" data-msg="Olá! Tenho interesse no CRM Crase, plano Essencial." href="https://ig.me/m/crase.ag">Quero o Essencial</a>
+      </article>
+      <article class="plano top rv">
+        <span class="selo">Mais escolhido</span>
+        <h3>Profissional</h3>
+        <p class="d">Para não deixar nenhum contato sem retorno.</p>
+        <p class="v" data-m="167" data-a="901,80"><small>R$</small><em style="font-style:normal" class="pv">167</em> <span class="pu">/mês</span></p>
+        <p class="n pn">Contrato mínimo de 6 meses</p>
+        <ul><li>Tudo do Essencial</li><li>2 números de WhatsApp</li><li>Até 5 usuários</li><li>Automação de follow-up</li></ul>
+        <a class="btn wa" data-local="crm-profissional" data-msg="Olá! Tenho interesse no CRM Crase, plano Profissional." href="https://ig.me/m/crase.ag">Quero o Profissional</a>
+      </article>
+      <article class="plano rv">
+        <h3>360</h3>
+        <p class="d">Para operações com mais de um atendente e funil automatizado de ponta a ponta.</p>
+        <p class="v" data-m="247" data-a="1.333,80"><small>R$</small><em style="font-style:normal" class="pv">247</em> <span class="pu">/mês</span></p>
+        <p class="n pn">Contrato mínimo de 6 meses</p>
+        <ul><li>Tudo do Profissional</li><li>Até 5 números de WhatsApp</li><li>Até 10 usuários</li><li>Automação completa e fluxos</li><li>Agentes de IA no funil (até 800 conversas/mês)</li><li>Distribuição automática de leads</li><li>Suporte prioritário</li></ul>
+        <a class="btn g wa" data-local="crm-360" data-msg="Olá! Tenho interesse no CRM Crase, plano 360." href="https://ig.me/m/crase.ag">Quero o 360</a>
+      </article>
+    </div>
+    <div class="tabw"><table class="tab">
+      <caption class="rot" style="text-align:left;margin:0 0 6px">Comparar os planos</caption>
+      <thead><tr><th scope="col">O que contempla</th><th scope="col">Essencial</th><th scope="col">Profissional</th><th scope="col">360</th></tr></thead>
+      <tbody>
+        <tr><td>Números de WhatsApp</td><td>1</td><td>2</td><td>Até 5</td></tr>
+        <tr><td>Usuários</td><td>Até 2</td><td>Até 5</td><td>Até 10</td></tr>
+        <tr><td>Rastreabilidade da consulta até o anúncio</td><td class="s">✓</td><td class="s">✓</td><td class="s">✓</td></tr>
+        <tr><td>Relatórios com link para cada conversa</td><td class="s">✓</td><td class="s">✓</td><td class="s">✓</td></tr>
+        <tr><td>Status de cada atendimento</td><td class="s">✓</td><td class="s">✓</td><td class="s">✓</td></tr>
+        <tr><td>Automação de follow-up</td><td>–</td><td class="s">✓</td><td class="s">✓</td></tr>
+        <tr><td>Automação completa e fluxos</td><td>–</td><td>–</td><td class="s">✓</td></tr>
+        <tr><td>Agentes de IA no funil</td><td>–</td><td>–</td><td>Até 800 conversas/mês</td></tr>
+        <tr><td>Distribuição automática de leads</td><td>–</td><td>–</td><td class="s">✓</td></tr>
+        <tr><td>Suporte</td><td>Horário comercial</td><td>Horário comercial</td><td>Prioritário</td></tr>
+      </tbody>
+    </table></div>
+    <p class="letras">Contrato mínimo de 6 meses, mensal ou à vista com 10% de desconto. Implantação sob consulta. As mensagens do WhatsApp são cobradas pela Meta, direto no cartão da empresa. Clientes da agência Crase têm condições especiais.</p>
+  </div>
+</section>
+<section class="band faq" id="faq"><div class="w"><div><p class="rot">[ Dúvidas ]</p><h2>Dúvidas sobre o CRM</h2></div><div><details><summary>Preciso ser cliente da agência para usar o CRM?</summary><p>Não. Qualquer empresa pode contratar o CRM Crase, de qualquer segmento. Quem também é cliente da agência tem condições especiais.</p></details><details><summary>Quanto custa a implantação?</summary><p>A implantação é sob consulta, porque depende de quantos números, usuários e fluxos a operação tem.</p></details><details><summary>As mensagens do WhatsApp estão incluídas?</summary><p>Não. As mensagens são cobradas pela Meta, direto no cartão da empresa.</p></details><details><summary>Posso mudar de plano depois?</summary><p>Fale com a Crase pelo WhatsApp: a mudança é combinada conforme a operação cresce.</p></details><details><summary>Como funciona o pagamento?</summary><p>Contrato mínimo de 6 meses, mensal ou à vista com 10% de desconto.</p></details></div></div></section><section class="band curta prox dark"><div class="w"><h2>Quer ver o CRM funcionando na sua operação?</h2><a class="btn p wa" data-local="crm-fim" data-msg="Olá! Quero ver como o CRM Crase funcionaria na minha empresa." href="https://ig.me/m/crase.ag">Conversar no WhatsApp</a></div></section>
+<section class="band curta"><div class="w"><p class="rot">[ Outros serviços ]</p><h2 style="font-size:clamp(30px,3.6vw,44px)">Uma etapa sustenta a outra.</h2><div class="outros"><a href="anuncios.html"><i class="ic ic-anuncios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l6 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a3.5 3.5 0 0 1 0 6"/><path d="M18.5 6a7.5 7.5 0 0 1 0 12"/></svg></i>Gestão de anúncios</a><a href="criativos.html"><i class="ic ic-criativos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></i>Criativos e site</a><a href="backstage.html"><i class="ic ic-backstage"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6.5 4.8 8.2 7.5 5"/><polyline points="3 12.5 4.8 14.2 7.5 11"/><polyline points="3 18.5 4.8 20.2 7.5 17"/><line x1="11" y1="7" x2="21" y2="7"/><line x1="11" y1="13" x2="21" y2="13"/><line x1="11" y1="19" x2="17" y2="19"/></svg></i>Backstage</a><a href="blueprint.html"><i class="ic ic-blueprint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg></i>Blueprint</a></div></div></section>
+</main>
+<footer>
+  <div class="w">
+    <div><a class="logo" href="index.html">Crase</a><p style="margin:0">Agência de performance para clínicas. Do primeiro anúncio à agenda.</p></div>
+    <div><b>Serviços</b><a href="anuncios.html">Gestão de anúncios</a><a href="criativos.html">Criativos e site</a><a href="backstage.html">Backstage</a><a href="blueprint.html">Blueprint</a><a href="crm.html">CRM Crase</a></div>
+    <div><b>Crase</b><a href="index.html#metodo">Método</a><a href="sobre.html">Sobre a Crase</a><a href="mailto:crase.ag@gmail.com">crase.ag@gmail.com</a><a href="https://www.instagram.com/crase.ag/">Instagram @crase.ag</a></div>
+    <div class="fim"><span>© 2026 Crase</span><a href="privacidade.html">Política de privacidade</a></div>
+  </div>
+</footer>
+<a class="flut btn wa" data-local="flutuante" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag" aria-label="Conversar com a Crase no WhatsApp"></a>
+<div class="lgpd" id="lgpd" role="dialog" aria-label="Cookies">
+  <p>A Crase usa cookies para medir as visitas e melhorar os anúncios. Você pode aceitar ou recusar. <a href="privacidade.html">Saiba mais</a></p>
+  <button class="no" type="button" id="lg-no">Recusar</button><button class="ok" type="button" id="lg-ok">Aceitar</button>
+</div>
+<script src="js/site.js"></script>
+</body>
+</html>

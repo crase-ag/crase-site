@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Blueprint: análise inicial para clínicas · Crase</title>
+<meta name="description" content="Análise do mercado e da operação da clínica por R$ 500, sem contrato mensal: documento com prioridades, reunião e uma semana de suporte.">
+<meta property="og:title" content="Blueprint: análise inicial para clínicas · Crase">
+<meta property="og:description" content="Análise do mercado e da operação da clínica por R$ 500, sem contrato mensal: documento com prioridades, reunião e uma semana de suporte.">
+<meta name="theme-color" content="#4a0f26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/freeserif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/aileron-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<style>.preco{background:var(--lavanda);color:var(--tinta);border-radius:32px;padding:clamp(28px,4vw,44px)}
+.preco .v{font:300 clamp(64px,8vw,96px)/1 var(--sans);letter-spacing:-.03em;color:var(--marinho);margin:6px 0 4px}
+.preco .v small{font-size:.32em;vertical-align:top;margin-right:6px;position:relative;top:.5em}
+.preco .q{font-size:15px;color:#33415c;margin:0 0 24px}
+.preco ul{list-style:none;margin:0 0 30px;padding:0;border-top:1px solid rgba(27,58,107,.22)}
+.preco li{padding:13px 0 13px 30px;border-bottom:1px solid rgba(27,58,107,.22);position:relative;font-size:17px}
+.preco li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:7px;border-left:2px solid var(--marinho);border-bottom:2px solid var(--marinho);transform:rotate(-45deg)}
+.preco .btn{background:var(--marinho);color:#fff;width:100%;justify-content:center}
+.preco .rot{color:var(--marinho);margin-bottom:6px}
+.video{border-radius:28px;overflow:hidden;background:var(--tinta);aspect-ratio:9/16;max-width:360px}
+.video video{width:100%;height:100%;object-fit:cover;display:block}
+.grade{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 0;padding:0;list-style:none}
+.grade li{border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;background:var(--card);font-size:16px}</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<header class="topo dark">
+  <div class="w">
+    <a class="logo" href="index.html" aria-label="Crase, página inicial">Crase</a>
+    <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="index.html#metodo">Método</a>
+      <div class="dd"><button type="button" aria-expanded="false">Serviços</button><div class="painel"><a href="anuncios.html"><i class="ic ic-anuncios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l6 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a3.5 3.5 0 0 1 0 6"/><path d="M18.5 6a7.5 7.5 0 0 1 0 12"/></svg></i><span><b>Gestão de anúncios</b>Google Ads e Meta Ads</span></a><a href="criativos.html"><i class="ic ic-criativos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></i><span><b>Criativos e site</b>Anúncios, vídeos e páginas</span></a><a href="backstage.html"><i class="ic ic-backstage"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6.5 4.8 8.2 7.5 5"/><polyline points="3 12.5 4.8 14.2 7.5 11"/><polyline points="3 18.5 4.8 20.2 7.5 17"/><line x1="11" y1="7" x2="21" y2="7"/><line x1="11" y1="13" x2="21" y2="13"/><line x1="11" y1="19" x2="17" y2="19"/></svg></i><span><b>Backstage</b>Processos e projetos da clínica</span></a><a href="blueprint.html" aria-current=page><i class="ic ic-blueprint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg></i><span><b>Blueprint</b>Análise inicial, R$ 500</span></a><a href="crm.html"><i class="ic ic-crm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19.5 8H20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3.5"/></svg></i><span><b>CRM Crase</b>WhatsApp, origem e status</span></a></div></div>
+      <a href="crm.html">CRM</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="index.html#faq">Dúvidas</a>
+      <a class="btn p wa" data-local="menu-celular" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag">Conversar no WhatsApp</a>
+    </nav>
+    <a class="btn p wa" data-local="menu" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag">Fale com a Crase</a>
+  </div>
+</header>
+<main>
+<section class="ph t-blueprint dark">
+  <i class="star bigstar" aria-hidden="true"></i>
+  <div class="w">
+    <div>
+      <p class="migalha"><a href="index.html">Início</a> / <a href="index.html#servicos">Serviços</a></p>
+      <svg class="ico ico-g" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg>
+      <p class="rot">[ Blueprint ]</p>
+      <h1>Antes de investir mais, <span class="sel">saiba onde</span> a sua clínica está.</h1>
+      <p class="lead">Uma análise do mercado e da operação da clínica, sem contrato mensal. Ao final, você sabe o que está travando o crescimento e o que fazer primeiro, com ou sem a Crase.</p>
+    </div>
+    <div class="preco rv">
+      <p class="rot">Investimento único</p>
+      <p class="v"><small>R$</small>500</p>
+      <p class="q">Sem contrato mensal</p>
+      <ul><li>Documento completo com análise e plano de prioridades</li><li>Reunião de apresentação dos resultados</li><li>Uma semana de suporte após a entrega</li></ul>
+      <a class="btn p wa" data-local="blueprint-topo" data-msg="Olá! Quero solicitar o Blueprint para a minha clínica." href="https://ig.me/m/crase.ag">Quero o meu Blueprint</a>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="w dois">
+    <div class="video rv"><video src="../video/blueprint.mp4" poster="../img/poster-blueprint.jpg" controls playsinline preload="none" aria-label="Vídeo: o que é o Blueprint"></video></div>
+    <div>
+      <p class="rot">[ O que é analisado ]</p>
+      <h2 style="margin-bottom:24px">Tudo avaliado e traduzido em <span class="sel">prioridades</span>.</h2>
+      <p>O Blueprint é a primeira etapa do método da Crase. Ele olha para fora, para o mercado, e para dentro, para a operação, antes de qualquer recomendação de investimento.</p>
+      <ul class="grade"><li>Concorrência</li><li>Demanda</li><li>Posicionamento</li><li>Contas de anúncio</li><li>Atendimento</li><li>Site</li><li>Instagram</li></ul>
+    </div>
+  </div>
+</section>
+<section class="band dark" style="background:var(--marinho)">
+  <div class="w">
+    <p class="rot">[ Como funciona ]</p>
+    <h2>Do pedido à <span class="sel">reunião</span>.</h2>
+    <div class="cards">
+      <div class="cd rv"><i class="n">1</i><h3>Conversa</h3><p>Você conta como a clínica funciona hoje e envia os acessos necessários.</p></div>
+      <div class="cd rv"><i class="n">2</i><h3>Análise</h3><p>A Crase avalia mercado, contas de anúncio, atendimento, site e Instagram.</p></div>
+      <div class="cd rv"><i class="n">3</i><h3>Entrega</h3><p>Documento com o diagnóstico e o plano de prioridades, apresentado em reunião, e uma semana de suporte.</p></div>
+    </div>
+  </div>
+</section>
+<section class="band faq" id="faq"><div class="w"><div><p class="rot">[ Dúvidas ]</p><h2>Perguntas frequentes</h2></div><div><details><summary>Preciso contratar a Crase depois do Blueprint?</summary><p>Não. O plano de prioridades serve para a clínica seguir com ou sem a Crase.</p></details><details><summary>Preciso já anunciar para fazer o Blueprint?</summary><p>Não. Se a clínica ainda não anuncia, a análise mostra o que preparar antes de começar.</p></details><details><summary>O que eu recebo no final?</summary><p>Um documento completo com análise e plano de prioridades, uma reunião de apresentação e uma semana de suporte.</p></details></div></div></section><section class="band curta prox dark"><div class="w"><h2>Comece sabendo onde a sua clínica está.</h2><a class="btn p wa" data-local="blueprint-fim" data-msg="Olá! Quero solicitar o Blueprint para a minha clínica." href="https://ig.me/m/crase.ag">Quero o meu Blueprint</a></div></section>
+<section class="band curta"><div class="w"><p class="rot">[ Outros serviços ]</p><h2 style="font-size:clamp(30px,3.6vw,44px)">Uma etapa sustenta a outra.</h2><div class="outros"><a href="anuncios.html"><i class="ic ic-anuncios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l6 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a3.5 3.5 0 0 1 0 6"/><path d="M18.5 6a7.5 7.5 0 0 1 0 12"/></svg></i>Gestão de anúncios</a><a href="criativos.html"><i class="ic ic-criativos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></i>Criativos e site</a><a href="backstage.html"><i class="ic ic-backstage"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6.5 4.8 8.2 7.5 5"/><polyline points="3 12.5 4.8 14.2 7.5 11"/><polyline points="3 18.5 4.8 20.2 7.5 17"/><line x1="11" y1="7" x2="21" y2="7"/><line x1="11" y1="13" x2="21" y2="13"/><line x1="11" y1="19" x2="17" y2="19"/></svg></i>Backstage</a><a href="crm.html"><i class="ic ic-crm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19.5 8H20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3.5"/></svg></i>CRM Crase</a></div></div></section>
+</main>
+<footer>
+  <div class="w">
+    <div><a class="logo" href="index.html">Crase</a><p style="margin:0">Agência de performance para clínicas. Do primeiro anúncio à agenda.</p></div>
+    <div><b>Serviços</b><a href="anuncios.html">Gestão de anúncios</a><a href="criativos.html">Criativos e site</a><a href="backstage.html">Backstage</a><a href="blueprint.html">Blueprint</a><a href="crm.html">CRM Crase</a></div>
+    <div><b>Crase</b><a href="index.html#metodo">Método</a><a href="sobre.html">Sobre a Crase</a><a href="mailto:crase.ag@gmail.com">crase.ag@gmail.com</a><a href="https://www.instagram.com/crase.ag/">Instagram @crase.ag</a></div>
+    <div class="fim"><span>© 2026 Crase</span><a href="privacidade.html">Política de privacidade</a></div>
+  </div>
+</footer>
+<a class="flut btn wa" data-local="flutuante" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag" aria-label="Conversar com a Crase no WhatsApp"></a>
+<div class="lgpd" id="lgpd" role="dialog" aria-label="Cookies">
+  <p>A Crase usa cookies para medir as visitas e melhorar os anúncios. Você pode aceitar ou recusar. <a href="privacidade.html">Saiba mais</a></p>
+  <button class="no" type="button" id="lg-no">Recusar</button><button class="ok" type="button" id="lg-ok">Aceitar</button>
+</div>
+<script src="js/site.js"></script>
+</body>
+</html>
