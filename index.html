@@ -1,288 +1,266 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Crase · Tráfego pago para clínicas e médicos</title>
-  <meta name="description" content="A Crase é uma agência de tráfego pago para clínicas e médicos. A gente entende o negócio, a operação e o atendimento antes de falar de campanha.">
-  <meta property="og:title" content="Lead não é paciente.">
-  <meta property="og:description" content="Tráfego pago para clínicas e médicos, do anúncio à agenda.">
-  <meta property="og:image" content="https://crase.cloud/img/retrato.jpg">
-  <meta name="theme-color" content="#4A0F26">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="estilo.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crase · Agência de performance para clínicas</title>
+<meta name="description" content="A Crase é uma agência de performance especializada em clínicas: tráfego pago, criativos, site, CRM e processos internos em uma única estratégia, do primeiro anúncio à agenda.">
+<meta property="og:title" content="Crase · Agência de performance para clínicas">
+<meta property="og:description" content="A Crase é uma agência de performance especializada em clínicas: tráfego pago, criativos, site, CRM e processos internos em uma única estratégia, do primeiro anúncio à agenda.">
+<meta name="theme-color" content="#4a0f26">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/freeserif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/aileron-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<style>
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(64px,8vw,110px);background:var(--bordo)}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(44px,6.6vw,88px);line-height:.98}
+.hero .lead{margin:28px 0 36px;max-width:40ch}
+.hero .lead b{color:#fff}
+.mock{position:relative;display:grid;gap:14px;padding:clamp(22px,3vw,34px);border-radius:32px;background:var(--vinho);min-height:420px;align-content:center}
+.mock .star{position:absolute;top:24px;right:28px;--t:26px;color:var(--rose);animation:gira 14s linear infinite}
+.m-card{background:var(--papel);color:var(--tinta);border-radius:20px;padding:16px 18px;font-size:15px;line-height:1.45;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.m-card small{display:block;font:700 11px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--vinho);margin-bottom:6px}
+.m-ad{width:78%}.m-msg{width:82%;margin-left:auto;background:#dff3d8}.m-msg small{color:#2f6f3c}
+.m-res{width:92%;background:var(--lavanda)}.m-res b{display:block;font:400 22px/1.15 var(--serif);margin:2px 0 6px}
+.m-tag{display:inline-block;background:var(--tinta);color:var(--papel);border-radius:999px;padding:3px 10px;font-size:12px;margin:4px 4px 0 0}
+.m-note{font-size:13px;opacity:.85;margin:4px 0 0;text-align:center;max-width:none}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}.mock{min-height:0}}
+
+.metodo .cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:40px;align-items:end;margin-bottom:56px}
+.metodo .cab p{color:var(--soft)}
+.passos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink)}
+.passos li{padding:28px 28px 30px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column}
+.passos li:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--line)}
+.passos b{display:block;font:700 34px/1 var(--sans);color:var(--acc);margin-bottom:18px}
+.passos h3{font-size:32px;margin-bottom:10px}
+.passos p{font-size:17px;color:var(--soft);margin:0 0 16px}
+.passos a{margin-top:auto;font-size:15px;font-weight:700;color:var(--vinho);text-decoration:none}
+.passos a:hover{text-decoration:underline}
+.metodo .fecho{font:700 clamp(20px,2.2vw,26px)/1.35 var(--sans);margin:48px 0 0;max-width:none}
+@media(max-width:860px){.metodo .cab{grid-template-columns:1fr}.passos{grid-template-columns:1fr}.passos li,.passos li:not(:nth-child(3n+1)){padding:24px 0;border-left:0}}
+
+.caminho{background:var(--tinta)}
+.caminho .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:44px}
+.caminho .top p{color:rgba(243,239,233,.9)}
+.etapas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.etapa{border:1.5px solid rgba(243,239,233,.18);border-radius:26px;padding:24px}
+.etapa i{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;font:700 20px/1 var(--sans);font-style:normal;color:#fff;margin-bottom:18px}
+.etapa h3{font-size:28px;margin-bottom:8px}
+.etapa p{font-size:16px;color:rgba(243,239,233,.85);margin:0}
+.etapa:nth-child(1) i{background:var(--vinho)}.etapa:nth-child(2) i{background:var(--magenta)}.etapa:nth-child(3) i{background:var(--marinho)}.etapa:nth-child(4) i{background:var(--azul)}
+@media(max-width:900px){.caminho .top{grid-template-columns:1fr}.etapas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.etapas{grid-template-columns:1fr}}
+
+.servicos{background:var(--lavanda)}
+.servicos .cab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.7fr);gap:40px;align-items:end;margin-bottom:48px}
+.servicos .cab p{color:var(--soft)}
+@media(max-width:860px){.servicos .cab{grid-template-columns:1fr}}
+
+.crmh .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.crmh p{color:var(--soft)}
+.feat{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:10px}
+.feat li{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:16px 18px;font-size:17px}
+.feat li .star{--t:16px;color:var(--vinho);margin-top:5px}
+.feat li b{display:block}
+.feat li span{color:var(--soft);font-size:15px}
+.desde{font:300 clamp(44px,5vw,64px)/1 var(--sans);letter-spacing:-.03em;color:var(--vinho);margin:0 0 6px}
+.desde small{font-size:16px;letter-spacing:0;color:var(--soft)}
+@media(max-width:860px){.crmh .w{grid-template-columns:1fr}}
+
+.sobre{background:var(--bordo)}
+.sobre .w{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,6vw,88px);align-items:center}
+.sobre figure{margin:0;position:relative}
+.sobre img.f{width:100%;height:auto;aspect-ratio:695/926;object-fit:cover;border-radius:32px;display:block}
+.sobre figcaption{font-size:15px;margin-top:12px;color:var(--rose)}
+.sobre .olhinho{position:absolute;right:-22px;top:-22px;width:96px;height:96px}
+.sobre h2{margin-bottom:28px}
+.sobre p{font-size:19px;color:rgba(243,239,233,.95)}
+.sobre p b{color:#fff}
+@media(max-width:860px){.sobre .w{grid-template-columns:1fr}.sobre figure{max-width:340px}.sobre .olhinho{right:-10px}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<script>document.documentElement.classList.add('js')</script>
-
-<div class="barra"><div class="wrap">
-  <span><i class="star"></i>Tráfego pago para clínicas e médicos</span>
-  <a class="sec" href="https://www.instagram.com/crase.ag/" target="_blank" rel="noopener">@crase.ag</a>
-</div></div>
-
-<header id="topo">
-  <div class="wrap nav">
-    <a href="#" class="marca" aria-label="Crase, início">Crase</a>
-    <nav class="menu" id="menu">
-      <a href="#servicos">Serviços</a>
-      <a href="#paciente">O paciente</a>
-      <a href="#conteudo">Conteúdo</a>
-      <a href="#processo">Como funciona</a>
+<header class="topo dark">
+  <div class="w">
+    <a class="logo" href="index.html" aria-label="Crase, página inicial">Crase</a>
+    <button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="index.html#metodo">Método</a>
+      <div class="dd"><button type="button" aria-expanded="false">Serviços</button><div class="painel"><a href="anuncios.html"><i class="ic ic-anuncios"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l6 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a3.5 3.5 0 0 1 0 6"/><path d="M18.5 6a7.5 7.5 0 0 1 0 12"/></svg></i><span><b>Gestão de anúncios</b>Google Ads e Meta Ads</span></a><a href="criativos.html"><i class="ic ic-criativos"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></i><span><b>Criativos e site</b>Anúncios, vídeos e páginas</span></a><a href="backstage.html"><i class="ic ic-backstage"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6.5 4.8 8.2 7.5 5"/><polyline points="3 12.5 4.8 14.2 7.5 11"/><polyline points="3 18.5 4.8 20.2 7.5 17"/><line x1="11" y1="7" x2="21" y2="7"/><line x1="11" y1="13" x2="21" y2="13"/><line x1="11" y1="19" x2="17" y2="19"/></svg></i><span><b>Backstage</b>Processos e projetos da clínica</span></a><a href="blueprint.html"><i class="ic ic-blueprint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg></i><span><b>Blueprint</b>Análise inicial, R$ 500</span></a><a href="crm.html"><i class="ic ic-crm"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19.5 8H20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3.5"/></svg></i><span><b>CRM Crase</b>WhatsApp, origem e status</span></a></div></div>
+      <a href="crm.html">CRM</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="index.html#faq">Dúvidas</a>
+      <a class="btn p wa" data-local="menu-celular" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag">Conversar no WhatsApp</a>
     </nav>
-    <a href="#contato" class="btn btn-vinho">Falar com a Crase</a>
-    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <a class="btn p wa" data-local="menu" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag">Fale com a Crase</a>
   </div>
 </header>
-
 <main>
-<section class="hero">
-  <div class="ceu" id="ceu" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
+
+<section class="hero dark" id="topo">
+  <div class="w">
     <div>
-      <span class="selo rv"><i class="star"></i>Para donos de clínica e médicos</span>
-      <h1 class="rv d1">Lead não é <span class="sel"><i></i>paciente</span>.</h1>
-      <p class="lead rv d2">Campanha que enche o WhatsApp e não enche a agenda está <strong>medindo a coisa errada.</strong></p>
-      <div class="ctas rv d3">
-        <a href="#contato" class="btn btn-vinho">Falar com a Crase</a>
-        <a href="#servicos" class="btn btn-claro">Ver serviços</a>
-      </div>
-      <div class="provas rv d3">
-        <span class="selo">Google e Meta</span>
-        <span class="selo">Do anúncio à agenda</span>
-        <span class="selo">Relatório e reunião</span>
+      <p class="rot">[ Agência de performance para clínicas ]</p>
+      <h1>Do primeiro anúncio <span class="sel">à agenda</span>.</h1>
+      <p class="lead">A Crase organiza o caminho inteiro do paciente: anúncio, página, WhatsApp, agendamento e comparecimento. <b>Uma única estratégia, com método.</b></p>
+      <div class="acts">
+        <a class="btn p wa" data-local="hero" data-msg="Olá! Vim pelo site da Crase e quero conversar sobre a minha clínica." href="https://ig.me/m/crase.ag">Conversar no WhatsApp</a>
+        <a class="btn g" href="#metodo">Ver o método</a>
       </div>
     </div>
-    <div class="palco rv d2">
-      <div class="tela"><img src="img/retrato.jpg" alt="Retrato da equipe da Crase"></div>
-      <figure class="solta a"><img src="img/post-lead.jpg" alt="Post: lead não é paciente"><span>do feed</span></figure>
-      <figure class="solta b"><img src="img/post-contato.jpg" alt="Post: contato não é paciente"><span>@crase.ag</span></figure>
-      <div class="balao a">“Entraram 40 contatos.” Quantos chegaram ao consultório?</div>
-      <div class="balao b">O anúncio traz mensagem. A consulta é outra conta.</div>
+    <div class="mock" aria-label="Ilustração: uma conversa rastreada do anúncio até a consulta agendada">
+      <i class="star" aria-hidden="true"></i>
+      <div class="m-card m-ad rv"><small>Anúncio · Meta</small>Consulta com especialista. Agende sua avaliação pelo WhatsApp.</div>
+      <div class="m-card m-msg rv"><small>WhatsApp</small>Oi! Vi o anúncio e queria saber como funciona a primeira consulta.</div>
+      <div class="m-card m-res rv"><small>CRM Crase</small><b>Consulta agendada</b><span class="m-tag">Campanha: Consultas</span><span class="m-tag">Anúncio 03 · vídeo</span></div>
+      <p class="m-note">Ilustração com dados fictícios</p>
     </div>
   </div>
 </section>
 
-<div class="faixa" aria-hidden="true"><div class="trilho">
-  <span>Blueprint</span><span>Gestão de anúncios</span><span>Criativos</span><span>Site e landing page</span><span>Backstage</span>
-  <span>Blueprint</span><span>Gestão de anúncios</span><span>Criativos</span><span>Site e landing page</span><span>Backstage</span>
-</div></div>
-
-<section class="pad">
-  <div class="wrap">
+<section class="band metodo" id="metodo">
+  <div class="w">
     <div class="cab">
-      <span class="selo rv">Do clique à consulta</span>
-      <h2 class="rv d1">O relatório de tráfego <span class="sel"><i></i>para cedo</span> demais.</h2>
-      <p class="rv d2">A gente cruza o que aparece no gerenciador de anúncios com o que acontece <strong>no WhatsApp e na agenda.</strong></p>
+      <div><p class="rot">[ Método Crase ]</p><h2>Visão 360: do diagnóstico <span class="sel">à leitura</span> dos resultados.</h2></div>
+      <p>Seis etapas que se conectam. Nenhuma funciona sozinha, e é por isso que a Crase olha para todas antes de ligar o primeiro anúncio.</p>
     </div>
-    <div class="quatro">
-      <article class="tq rv"><div class="num">1</div><h3>Contatos</h3><p>Quem chamou. É onde muito relatório termina.</p></article>
-      <article class="tq rv d1"><div class="num">2</div><h3>Qualificados</h3><p>Quem procura um atendimento que a clínica oferece.</p></article>
-      <article class="tq rv d2"><div class="num">3</div><h3>Agendados</h3><p>Quem saiu da conversa com horário marcado.</p></article>
-      <article class="tq rv d3"><div class="num">4</div><h3>Compareceram</h3><p>Quem chegou ao consultório.</p></article>
+    <ol class="passos">
+      <li class="rv"><b>1</b><h3>Blueprint</h3><p>Antes de investir, entender onde a clínica está: mercado, concorrência, operação e números.</p><a href="blueprint.html">Como funciona o Blueprint →</a></li>
+      <li class="rv"><b>2</b><h3>Estrutura</h3><p>Site, landing pages, rastreamento e CRM prontos para receber cada contato do jeito certo.</p><a href="criativos.html">Criativos e site →</a></li>
+      <li class="rv"><b>3</b><h3>Aquisição</h3><p>Google, Meta e um Instagram que funciona como canal de aquisição, não como vitrine.</p><a href="anuncios.html">Gestão de anúncios →</a></li>
+      <li class="rv"><b>4</b><h3>Conversão</h3><p>Cada lead com origem e status, do primeiro contato ao agendamento.</p><a href="crm.html">CRM Crase →</a></li>
+      <li class="rv"><b>5</b><h3>Backstage</h3><p>Processos e projetos internos organizados para a equipe dar conta do que chega.</p><a href="backstage.html">Backstage →</a></li>
+      <li class="rv"><b>6</b><h3>Leitura</h3><p>Relatório e reunião todo mês, com o que funcionou, o que não funcionou e o próximo passo.</p><a href="anuncios.html#leitura">Como é a leitura →</a></li>
+    </ol>
+    <p class="fecho">Uma etapa sustenta a outra. Crescimento consistente é processo, não campanha.</p>
+  </div>
+</section>
+
+<section class="band curta caminho dark" id="caminho">
+  <div class="w">
+    <div class="top">
+      <h2>Quantos dos contatos deste mês <span class="sel">viraram consulta</span>?</h2>
+      <p>A maioria das clínicas sabe quanto investiu em anúncios. Poucas sabem quantos pacientes vieram desse investimento. O método existe para responder a essa pergunta.</p>
+    </div>
+    <div class="etapas">
+      <div class="etapa rv"><i>1</i><h3>Contatos</h3><p>Quem chamou. É onde a maioria dos relatórios termina.</p></div>
+      <div class="etapa rv"><i>2</i><h3>Qualificados</h3><p>Quem procura um atendimento que a clínica oferece.</p></div>
+      <div class="etapa rv"><i>3</i><h3>Agendados</h3><p>Quem saiu da conversa com horário marcado.</p></div>
+      <div class="etapa rv"><i>4</i><h3>Compareceram</h3><p>Quem chegou ao consultório. É aqui que o investimento se paga.</p></div>
     </div>
   </div>
 </section>
 
-<section class="bloco lavanda pad" id="servicos">
-  <div class="wrap">
+<section class="band servicos" id="servicos">
+  <div class="w">
     <div class="cab">
-      <span class="selo rv">Serviços</span>
-      <h2 class="rv d1">A agenda depende de mais do que o <span class="sel"><i></i>anúncio</span>.</h2>
+      <div><p class="rot">[ Serviços ]</p><h2>O que a Crase faz pela <span class="sel">sua clínica</span>.</h2></div>
+      <p>Clique em um serviço para ver tudo o que ele inclui, ou chame direto no WhatsApp.</p>
     </div>
-    <div class="tres">
-      <article class="sv rv">
-        <div class="topo"><b>anúncios</b><i class="star"></i></div>
-        <div class="corpo"><h3>Gestão de anúncios</h3><ul><li>Uma ou duas plataformas: Google e Meta</li><li>Estrutura das campanhas</li><li>Otimização</li><li>Reunião e relatório</li></ul><a class="ir" href="#contato" data-serv="Gestão de anúncios">Quero conversar <i class="star"></i></a></div>
+    <div class="servs">
+      <article class="sv c1 rv">
+        <div class="capa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h2l6 4V5L6 9H4a1 1 0 0 0-1 1z"/><path d="M15.5 9a3.5 3.5 0 0 1 0 6"/><path d="M18.5 6a7.5 7.5 0 0 1 0 12"/></svg><b>anúncios</b><i class="star"></i></div>
+        <div class="corpo">
+          <div><h3><a href="anuncios.html">Gestão de anúncios</a></h3><p class="res">Paciente qualificado, não volume de lead.</p><ul><li>Google e Meta</li><li>Estrutura das campanhas</li><li>Otimização</li><li>Reunião e relatório</li></ul></div>
+          <div class="pe"><span class="mais">Ver detalhes <i class="star"></i></span><a class="btn g wa" data-local="card-anuncios" data-msg="Olá! Quero conversar sobre gestão de anúncios para a minha clínica." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
+        </div>
       </article>
-      <article class="sv rv d1">
-        <div class="topo"><b>criativos</b><i class="star"></i></div>
-        <div class="corpo"><h3>Criativos e site</h3><ul><li>Criativos estáticos</li><li>Roteiros de vídeo</li><li>Edição de vídeo</li><li>Site e landing page</li></ul><a class="ir" href="#contato" data-serv="Criativos e site">Quero conversar <i class="star"></i></a></div>
+      <article class="sv c2 rv">
+        <div class="capa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg><b>criativos</b><i class="star"></i></div>
+        <div class="corpo">
+          <div><h3><a href="criativos.html">Criativos e site</a></h3><p class="res">Peças e páginas que cumprem o que o anúncio promete.</p><ul><li>Criativos estáticos</li><li>Roteiros e edição de vídeo</li><li>Conteúdo para o Instagram</li><li>Site e landing page</li></ul></div>
+          <div class="pe"><span class="mais">Ver detalhes <i class="star"></i></span><a class="btn g wa" data-local="card-criativos" data-msg="Olá! Quero conversar sobre criativos e site para a minha clínica." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
+        </div>
       </article>
-      <article class="sv rv d2">
-        <div class="topo"><b>backstage</b><i class="star"></i></div>
-        <div class="corpo"><h3>Backstage</h3><ul><li>Mapeamento dos processos da clínica</li><li>Gaps e plano de melhoria</li><li>Recomendação de ferramenta</li><li>Acompanhamento do que foi estruturado</li></ul><a class="ir" href="#contato" data-serv="Backstage">Quero conversar <i class="star"></i></a></div>
+      <article class="sv c3 rv">
+        <div class="capa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 6.5 4.8 8.2 7.5 5"/><polyline points="3 12.5 4.8 14.2 7.5 11"/><polyline points="3 18.5 4.8 20.2 7.5 17"/><line x1="11" y1="7" x2="21" y2="7"/><line x1="11" y1="13" x2="21" y2="13"/><line x1="11" y1="19" x2="17" y2="19"/></svg><b>backstage</b><i class="star"></i></div>
+        <div class="corpo">
+          <div><h3><a href="backstage.html">Backstage</a></h3><p class="res">A equipe pronta para dar conta do que chega.</p><ul><li>Mapeamento dos processos</li><li>Gaps e plano de melhoria</li><li>Recomendação de ferramenta</li><li>Acompanhamento</li></ul></div>
+          <div class="pe"><span class="mais">Ver detalhes <i class="star"></i></span><a class="btn g wa" data-local="card-backstage" data-msg="Olá! Quero saber mais sobre o Backstage para a minha clínica." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
+        </div>
+      </article>
+      <article class="sv c4 larga rv">
+        <div class="capa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.8 8.2l-2.2 5.4-5.4 2.2 2.2-5.4z"/></svg><b>blueprint</b><i class="star"></i></div>
+        <div class="corpo">
+          <div><h3><a href="blueprint.html">Blueprint</a></h3><p class="res">Saber onde a clínica está antes de investir mais. Sem contrato mensal.</p></div><p class="preco-mini">R$ 500<small>investimento único</small></p>
+          <div class="pe"><span class="mais">Ver detalhes <i class="star"></i></span><a class="btn g wa" data-local="card-blueprint" data-msg="Olá! Quero solicitar o Blueprint para a minha clínica." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
+        </div>
+      </article>
+      <article class="sv c5 larga rv">
+        <div class="capa"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M19.5 8H20a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-3.5"/></svg><b>crm</b><i class="star"></i></div>
+        <div class="corpo">
+          <div><h3><a href="crm.html">CRM Crase</a></h3><p class="res">WhatsApp integrado, com a origem e o status de cada conversa.</p></div><p class="preco-mini" style="color:var(--vinho)">R$ 97<small>a partir de, por mês</small></p>
+          <div class="pe"><span class="mais">Ver detalhes <i class="star"></i></span><a class="btn g wa" data-local="card-crm" data-msg="Olá! Tenho interesse no CRM Crase." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
+        </div>
       </article>
     </div>
-    <div class="faixa-blueprint rv">
-      <div>
-        <h3>Blueprint: saber onde a clínica está</h3>
-        <p>A análise inicial do seu mercado e da sua operação, sem contrato mensal.</p>
-        <div class="itens"><span>Documento completo</span><span>Reunião para explicar tudo</span><span>1 semana de suporte</span></div>
-      </div>
-      <a href="#contato" class="btn btn-claro" data-serv="Blueprint">Pedir o Blueprint</a>
-    </div>
   </div>
 </section>
 
-<section class="noite escuro pad" id="paciente">
-  <div class="wrap">
-    <div class="cab">
-      <span class="selo rv">A decisão do paciente</span>
-      <h2 class="rv d1">O paciente ainda está <span class="sel"><i></i>decidindo</span>.</h2>
-      <p class="rv d2">Quem vai fazer uma consulta de ticket alto <strong>raramente clica e agenda no mesmo dia.</strong> Isso leva dias, às vezes semanas.</p>
-    </div>
-  </div>
-  <div class="trajeto">
-    <div class="etapa rv"><em>01</em><p>Pesquisa no Google</p></div>
-    <div class="etapa rv d1"><em>02</em><p>Entra no seu Instagram</p></div>
-    <div class="etapa rv d2"><em>03</em><p>Salva e manda para alguém</p></div>
-    <div class="etapa rv d3"><em>04</em><p>Só depois chama</p></div>
-  </div>
-</section>
-
-<section class="pad" id="conteudo">
-  <div class="wrap">
-    <div class="cab">
-      <span class="selo rv">Direto do nosso Instagram</span>
-      <h2 class="rv d1">Boa decisão começa com <span class="sel"><i></i>boa pergunta</span>.</h2>
-    </div>
-    <div class="mural">
-      <a class="pol rv" href="https://www.instagram.com/p/Dg8jnXXlpRF/" target="_blank" rel="noopener"><img src="img/post-lead.jpg" alt="" loading="lazy"><span>Lead não é paciente</span></a>
-      <a class="pol rv d1" href="https://www.instagram.com/p/Dgakb7ClYbl/" target="_blank" rel="noopener"><img src="img/post-primeiro-contato.jpg" alt="" loading="lazy"><span>Quem nunca ouviu falar de você</span></a>
-      <a class="pol rv d2" href="https://www.instagram.com/p/DgNsmIIlaSl/" target="_blank" rel="noopener"><img src="img/post-nao-agenda.jpg" alt="" loading="lazy"><span>Chama e não agenda</span></a>
-      <a class="pol rv d3" href="https://www.instagram.com/p/DgLQ4c1lXXe/" target="_blank" rel="noopener"><img src="img/post-contato.jpg" alt="" loading="lazy"><span>Contato não é paciente</span></a>
-    </div>
-  </div>
-</section>
-
-<section class="pad" style="padding-top:20px">
-  <div class="wrap duas">
-    <div class="midias rv">
-      <div class="v"><video src="video/blueprint.mp4" poster="img/poster-blueprint.jpg" controls playsinline preload="none" aria-label="Vídeo: o que é o Blueprint"></video></div>
-      <div class="f f1"><img src="img/conversa.jpg" alt="Conversa em uma mesa de café" loading="lazy"></div>
-      <div class="f f2"><img src="img/telefone.jpg" alt="Telefone antigo fora do gancho" loading="lazy"></div>
-    </div>
+<section class="band crmh" id="crm">
+  <div class="w">
     <div>
-      <span class="selo rv">Como a gente trabalha</span>
-      <h2 class="rv d1" style="margin-top:22px">Antes da campanha, vem a <span class="sel"><i></i>conversa</span>.</h2>
-      <p class="txt rv d2">A gente trabalha lado a lado com a clínica. Dá o play e entende por onde começar.</p>
-      <ul class="lista rv d2">
-        <li><i><span class="star"></span></i>Entende o negócio antes de anunciar</li>
-        <li><i><span class="star"></span></i>Olha a operação e o atendimento</li>
-        <li><i><span class="star"></span></i>Acompanha do clique até a consulta</li>
-        <li><i><span class="star"></span></i>Explica o que os números mostram</li>
-      </ul>
+      <p class="rot">[ CRM Crase ]</p>
+      <h2 style="margin-bottom:24px">Lead que não é registrado vira <span class="sel">lead esquecido</span>.</h2>
+      <p>O CRM Crase reúne em uma única caixa de entrada os contatos que chegam pelos anúncios, pelo site e pelo WhatsApp. Foi desenvolvido pela Crase para clínicas e está disponível para empresas de qualquer segmento.</p>
+      <p class="desde"><small>a partir de </small>R$ 97<small>/mês</small></p>
+      <p style="font-size:15px">Contrato mínimo de 6 meses. Três planos.</p>
+      <div class="acts"><a class="btn p" href="crm.html">Conhecer o CRM e os planos</a><a class="btn g wa" data-local="home-crm" data-msg="Olá! Tenho interesse no CRM Crase." href="https://ig.me/m/crase.ag">WhatsApp</a></div>
     </div>
+    <ul class="feat">
+      <li class="rv"><i class="star"></i><div><b>WhatsApp integrado</b><span>Todas as conversas da clínica em um só lugar.</span></div></li>
+      <li class="rv"><i class="star"></i><div><b>Da consulta até o anúncio</b><span>Cada contato chega com a campanha e o anúncio de origem.</span></div></li>
+      <li class="rv"><i class="star"></i><div><b>Status de cada atendimento</b><span>Quem respondeu, quem agendou, quem ficou sem retorno.</span></div></li>
+      <li class="rv"><i class="star"></i><div><b>Relatórios com link para a conversa</b><span>O número do relatório leva direto ao atendimento.</span></div></li>
+    </ul>
   </div>
 </section>
 
-<section class="bloco marinho escuro pad" id="processo">
-  <div class="wrap">
-    <div class="cab">
-      <span class="selo rv">Como funciona</span>
-      <h2 class="rv d1">Tráfego é <span class="sel"><i></i>processo</span>.</h2>
-      <p class="rv d2">Quem espera retorno em 30 dias costuma desligar <strong>antes de a curva virar.</strong> Cada fase tem uma tarefa.</p>
-    </div>
-    <div class="fases">
-      <div class="fase rv"><small>Primeiro</small><h3>Fundação</h3><p>Medir certo antes de otimizar.</p></div>
-      <div class="fase rv d1"><small>Depois</small><h3>Testes</h3><p>Uma pergunta de cada vez.</p></div>
-      <div class="fase rv d2"><small>Por último</small><h3>Escala</h3><p>Só com a agenda pronta para receber.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="pad" id="contato">
-  <div class="wrap contato-grid">
+<section class="band sobre dark" id="sobre">
+  <div class="w">
+    <figure class="rv">
+      <img class="f" src="img/bruna.jpg" width="695" height="926" loading="lazy" alt="Bruna Hanquet, fundadora da Crase, em retrato em preto e branco">
+      <svg class="olhinho" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="196" fill="#f2c9d8"/><path d="M70 200 Q200 84 330 200 Q200 316 70 200 Z" fill="#f3efe9"/><circle cx="200" cy="200" r="50" fill="#8e1f4a"/><circle cx="200" cy="200" r="22" fill="#0a0e16"/><circle cx="216" cy="184" r="8" fill="#f3efe9"/></svg>
+      <figcaption>Bruna Hanquet, fundadora da Crase</figcaption>
+    </figure>
     <div>
-      <span class="selo rv">Fala com a gente</span>
-      <h2 class="rv d1">A conversa começa com o seu <span class="sel"><i></i>cenário</span>.</h2>
-      <ul class="passos rv d2">
-        <li><b>1</b>Conta como é a sua clínica hoje</li>
-        <li><b>2</b>Marca o que está precisando</li>
-        <li><b>3</b>Envia, e a gente olha junto</li>
-      </ul>
+      <p class="rot">[ Por que Crase ]</p>
+      <h2>Nada aqui é <span class="sel">por acaso</span>.</h2>
+      <p>Na língua portuguesa, a crase só aparece quando há um motivo: ela marca um encontro e indica para onde se vai. Para saber se ela é necessária, é preciso olhar a frase inteira.</p>
+      <p>Foi com esse olhar que <b>Bruna Hanquet</b> fundou a Crase. Formada em Administração, começou no mercado financeiro e passou por agências digitais atendendo saúde, e-commerce, mercado imobiliário e finanças. Em todos esses mercados, viu muito investimento em anúncio sem direção. Dessa inquietação nasceu uma agência que <b>enxerga o negócio inteiro antes de qualquer campanha</b>, e por isso o símbolo da marca é um olho.</p>
+      <p>Mais do que executar, a Crase transfere conhecimento: cada cliente entende o que está sendo feito, por que está sendo feito e o que os números mostram.</p>
+      <div class="acts" style="margin-top:30px"><a class="btn p" href="sobre.html">Conheça a história da Crase</a></div>
     </div>
-    <!-- Com WhatsApp: preencher data-wa com 55 + DDD + número, só dígitos. Vazio = copia o texto e abre o direct. -->
-    <form id="form" data-wa="" class="rv d1">
-      <div class="campo duo">
-        <label><span class="lb">Seu nome</span><input name="nome" placeholder="Ex.: Dra. Ana"></label>
-        <label><span class="lb">Cidade</span><input name="cidade" placeholder="Ex.: Itajaí"></label>
-      </div>
-      <div class="campo"><span class="lb">Você é</span><div class="chips" data-g="tipo"><button type="button">Dono de clínica</button><button type="button">Médico</button><button type="button">Outro profissional da saúde</button></div></div>
-      <div class="campo"><span class="lb">O que você procura</span><div class="chips" data-g="servico" data-multi><button type="button">Blueprint</button><button type="button">Gestão de anúncios</button><button type="button">Criativos e site</button><button type="button">Backstage</button></div></div>
-      <div class="campo"><span class="lb">Hoje você anuncia?</span><div class="chips" data-g="anuncia"><button type="button">Sim</button><button type="button">Já anunciei e parei</button><button type="button">Ainda não</button></div></div>
-      <button class="btn btn-vinho" type="submit">Enviar mensagem</button>
-      <p class="aviso" id="aviso" role="status"></p>
-      <p class="obs">A mensagem vai pelo Instagram da Crase. Não inclua dados de pacientes.</p>
-    </form>
   </div>
 </section>
 
-<section class="final escuro">
-  <div class="wrap">
-    <h2 class="rv">Sabe onde sua clínica perde <span class="sel"><i></i>paciente</span>?</h2>
-    <p class="rv d1">Chama a gente no direct e conta como está a captação hoje.</p>
-    <a class="btn rv d2" href="https://ig.me/m/crase.ag" target="_blank" rel="noopener">Falar com a Crase</a>
+<section class="band faq" id="faq"><div class="w"><div><p class="rot">[ Dúvidas ]</p><h2>Perguntas frequentes</h2></div><div><details><summary>A Crase atende só clínicas?</summary><p>A agência é especializada em saúde: clínicas, consultórios e médicos. O CRM Crase atende empresas de qualquer segmento.</p></details><details><summary>Por onde eu começo?</summary><p>Pelo <a href="blueprint.html">Blueprint</a>, se você ainda não sabe o que está travando o crescimento. Se já sabe, uma conversa pelo WhatsApp resolve.</p></details><details><summary>Preciso já ter site e Instagram estruturados?</summary><p>Não. Essa estrutura faz parte do trabalho.</p></details><details><summary>Em quanto tempo aparecem os primeiros resultados?</summary><p>Os primeiros meses são de aprendizado e ajuste das campanhas. A Crase não promete números em datas fixas, e o acompanhamento mensal mostra a evolução com clareza.</p></details><details><summary>Por que só o Blueprint e o CRM têm preço no site?</summary><p>Porque cada operação é diferente. A proposta dos outros serviços nasce do diagnóstico.</p></details><details><summary>Como é o primeiro contato?</summary><p>Uma conversa pelo WhatsApp. Se fizer sentido para os dois lados, o próximo passo é uma reunião.</p></details></div></div></section>
+
+<section class="band cta dark" id="contato">
+  <div class="w">
+    <p class="rot">[ Fale com a Crase ]</p>
+    <h2>O próximo paciente da sua clínica já está <span class="sel">procurando por você</span>.</h2>
+    <p>Antes de qualquer proposta, a Crase entende a sua operação e alinha expectativas.</p>
+    <a class="btn p wa" data-local="cta-final" data-msg="Olá! Vim pelo site da Crase e quero conversar sobre a minha clínica." href="https://ig.me/m/crase.ag">Conversar no WhatsApp</a>
   </div>
 </section>
 </main>
-
 <footer>
-  <div class="wrap">
-    <a href="#" class="marca">Crase</a>
-    <p>Tráfego pago para clínicas e médicos.</p>
-    <div class="redes">
-      <a href="https://www.instagram.com/crase.ag/" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://ig.me/m/crase.ag" target="_blank" rel="noopener">Direct</a>
-    </div>
-    <p>© 2026 Crase · <a href="privacidade.html">Política de Privacidade</a></p>
-    <div class="dev-franzano"><a href="https://franzano.com.br/?utm_source=site-crase&amp;utm_medium=rodape&amp;utm_campaign=desenvolvido-por" target="_blank" rel="noopener">Desenvolvido por <img src="img/franzano.png" alt="Franzano" width="58" height="20"></a></div>
+  <div class="w">
+    <div><a class="logo" href="index.html">Crase</a><p style="margin:0">Agência de performance para clínicas. Do primeiro anúncio à agenda.</p></div>
+    <div><b>Serviços</b><a href="anuncios.html">Gestão de anúncios</a><a href="criativos.html">Criativos e site</a><a href="backstage.html">Backstage</a><a href="blueprint.html">Blueprint</a><a href="crm.html">CRM Crase</a></div>
+    <div><b>Crase</b><a href="index.html#metodo">Método</a><a href="sobre.html">Sobre a Crase</a><a href="mailto:crase.ag@gmail.com">crase.ag@gmail.com</a><a href="https://www.instagram.com/crase.ag/">Instagram @crase.ag</a></div>
+    <div class="fim"><span>© 2026 Crase</span><a href="privacidade.html">Política de privacidade</a></div>
   </div>
 </footer>
-
-<a class="flutua" href="https://ig.me/m/crase.ag" target="_blank" rel="noopener" aria-label="Falar no direct"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M22 3 10.5 14.5M22 3l-7 18-4.5-6.5L3 10z"/></svg></a>
-
-<script>
-(() => {
-  const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const h = document.getElementById('topo'), b = document.getElementById('burger');
-  const rolar = () => h.classList.toggle('rolou', scrollY > 10);
-  rolar(); addEventListener('scroll', rolar, { passive: true });
-  b.onclick = () => b.setAttribute('aria-expanded', h.classList.toggle('aberto'));
-  document.querySelectorAll('#menu a').forEach(a => a.onclick = () => h.classList.remove('aberto'));
-
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -30px 0px' });
-  document.querySelectorAll('.rv').forEach(el => io.observe(el));
-
-  // estrelas subindo na capa
-  if (!reduz) for (let i = 0; i < 12; i++) {
-    const s = document.createElement('i'); s.className = 'star';
-    s.style.cssText = `--t:${10 + Math.random() * 26}px;left:${Math.random() * 100}%;animation-duration:${10 + Math.random() * 10}s;animation-delay:${-Math.random() * 18}s`;
-    document.getElementById('ceu').appendChild(s);
-  }
-
-  document.querySelectorAll('.chips').forEach(g => g.querySelectorAll('button').forEach(bt => {
-    bt.setAttribute('aria-pressed', 'false');
-    bt.onclick = () => {
-      if (!g.hasAttribute('data-multi')) g.querySelectorAll('button').forEach(x => x !== bt && x.setAttribute('aria-pressed', 'false'));
-      bt.setAttribute('aria-pressed', bt.getAttribute('aria-pressed') !== 'true');
-    };
-  }));
-  document.querySelectorAll('[data-serv]').forEach(a => a.addEventListener('click', () =>
-    document.querySelectorAll('[data-g="servico"] button').forEach(x => { if (x.textContent === a.dataset.serv) x.setAttribute('aria-pressed', 'true'); })));
-
-  const f = document.getElementById('form'), aviso = document.getElementById('aviso');
-  const marcados = g => [...f.querySelectorAll(`[data-g="${g}"] [aria-pressed="true"]`)].map(x => x.textContent);
-  const avisar = t => { aviso.textContent = t; aviso.classList.add('on'); };
-  f.onsubmit = async e => {
-    e.preventDefault();
-    const serv = marcados('servico');
-    if (!serv.length) return avisar('Marque pelo menos uma opção em "O que você procura".');
-    const nome = f.nome.value.trim(), cidade = f.cidade.value.trim();
-    const linhas = ['Oi, Crase! Vim pelo site.', ''];
-    if (nome) linhas.push('Nome: ' + nome);
-    if (cidade) linhas.push('Cidade: ' + cidade);
-    if (marcados('tipo').length) linhas.push('Sou: ' + marcados('tipo')[0]);
-    linhas.push('Procuro: ' + serv.join(', '));
-    if (marcados('anuncia').length) linhas.push('Anuncio hoje: ' + marcados('anuncia')[0]);
-    const texto = linhas.join('\n');
-    if (f.dataset.wa) return window.open(`https://wa.me/${f.dataset.wa}?text=${encodeURIComponent(texto)}`, '_blank', 'noopener');
-    let copiou = true;
-    try { await navigator.clipboard.writeText(texto); } catch { copiou = false; }
-    window.open('https://ig.me/m/crase.ag', '_blank', 'noopener');
-    avisar(copiou ? 'Mensagem copiada. É só colar no direct e enviar.' : 'Abrimos o direct. Conta para a gente o que você procura.');
-  };
-})();
-</script>
+<a class="flut btn wa" data-local="flutuante" data-msg="Olá! Vim pelo site da Crase e quero conversar." href="https://ig.me/m/crase.ag" aria-label="Conversar com a Crase no WhatsApp"></a>
+<div class="lgpd" id="lgpd" role="dialog" aria-label="Cookies">
+  <p>A Crase usa cookies para medir as visitas e melhorar os anúncios. Você pode aceitar ou recusar. <a href="privacidade.html">Saiba mais</a></p>
+  <button class="no" type="button" id="lg-no">Recusar</button><button class="ok" type="button" id="lg-ok">Aceitar</button>
+</div>
+<script src="js/site.js"></script>
 </body>
 </html>
